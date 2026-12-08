@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maasinta Media | Stories of the Maasai</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <img src="logo.jpg" alt="Maasinta Media" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <img src="hero.jpg" alt="Maasinta Media" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Stories that rise.<br>Culture that lasts.</h1>
+      <p>Maasinta Media is a media house rooted in Maasai culture — creating content, brands, and platforms for Maasai-speaking communities and everyone who wants to learn and connect.</p>
+      <a href="#contact" class="btn-primary">Start a Project</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Maasinta Media</h2>
+      <p class="lead">We exist to amplify Maasai voices, preserve and share our culture, and build modern media platforms that serve Maasai-speaking communities and curious audiences worldwide. From digital content today to television and radio tomorrow.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Culture First</h3>
+          <p>Content and storytelling grounded in Maasai traditions, language, and contemporary life.</p>
+        </div>
+        <div class="about-card">
+          <h3>Community</h3>
+          <p>Built for Maasai speakers and learners — education, news, entertainment, and connection.</p>
+        </div>
+        <div class="about-card">
+          <h3>Growth</h3>
+          <p>Social media presence now, with independent TV and FM stations launching under one roof.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section section-dark">
+    <div class="container">
+      <h2>What We Do</h2>
+      <div class="services-grid">
+        <div class="service">
+          <h3>Content Creation & Publishing</h3>
+          <p>Articles, video, audio, and multimedia stories in and about Maasai language and culture.</p>
+        </div>
+        <div class="service">
+          <h3>Branding & Visual Identity</h3>
+          <p>Identity systems that honor Maasai heritage while feeling modern and distinctive.</p>
+        </div>
+        <div class="service">
+          <h3>Website & Platform</h3>
+          <p>Digital homes for content, communities, and future broadcast channels.</p>
+        </div>
+        <div class="service">
+          <h3>Social Media & Growth</h3>
+          <p>Active presence across social platforms to reach and engage Maasai audiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platforms -->
+  <section id="platforms" class="section">
+    <div class="container">
+      <h2>Our Platforms</h2>
+      <p class="lead">One media house. Multiple voices. Starting digital, expanding to broadcast.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Digital & Social</h3>
+          <p>Website, social channels, and online content — live now and growing.</p>
+        </div>
+        <div class="about-card">
+          <h3>Maasinta TV</h3>
+          <p>Coming soon at tv.maasintamedia.co.ke — independent television presence under the Maasinta Media umbrella.</p>
+        </div>
+        <div class="about-card">
+          <h3>Maasinta FM</h3>
+          <p>Coming soon at radio.maasinta.co.ke — independent radio station serving Maasai-speaking listeners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work" class="section section-dark">
+    <div class="container">
+      <h2>Selected Work</h2>
+      <p class="lead">Our portfolio is growing. More case studies and original content coming soon.</p>
+      <div class="work-grid">
+        <div class="work-card">
+          <div class="work-placeholder">Cultural Content</div>
+          <h4>Maasai Stories</h4>
+          <p>Language, tradition, and modern life</p>
+        </div>
+        <div class="work-card">
+          <div class="work-placeholder">Brand Identity</div>
+          <h4>Visual System</h4>
+          <p>Logo, colors, and brand language</p>
+        </div>
+        <div class="work-card">
+          <div class="work-placeholder">Digital Platform</div>
+          <h4>Website Launch</h4>
+          <p>www.maasintamedia.co.ke</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <h2>Let’s Create Together</h2>
+      <p>Ready to partner, contribute content, or just talk ideas? Reach out — we’d love to hear from you.</p>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Email address" required>
+        <textarea placeholder="Tell us about your project or idea" rows="4" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Maasinta Media. All rights reserved.</p>
+      <p class="domain-note">www.maasintamedia.co.ke &nbsp;•&nbsp; Future: tv.maasintamedia.co.ke &nbsp;•&nbsp; radio.maasinta.co.ke</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
