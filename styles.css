@@ -66,11 +66,14 @@ h1, h2, h3, h4 {
 
 .clarion {
   font-family: 'Futura', 'Trebuchet MS', sans-serif;
-  font-size: 1.8rem;
+  font-size: 1.6rem;
   font-weight: 700;
   color: var(--blue);
   letter-spacing: 0.5px;
   line-height: 1;
+  display: flex;
+  align-items: center;
+  height: 56px;
 }
 
 .contact-info {
