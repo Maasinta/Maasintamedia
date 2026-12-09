@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maasinta Aai | Maasinta Media</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    .subtabs { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 32px 0; }
+    .subtabs button { padding: 10px 20px; border: 1px solid var(--blue); background: white; color: var(--blue); border-radius: 6px; cursor: pointer; font-weight: 500; }
+    .subtabs button.active { background: var(--blue); color: white; }
+    .tab-content { display: none; max-width: 900px; margin: 0 auto; }
+    .tab-content.active { display: block; }
+    .tab-content h3 { margin: 24px 0 12px; color: var(--maroon); }
+    .tab-content table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    .tab-content th, .tab-content td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    .tab-content th { background: var(--blue); color: white; }
+    .map-img { width: 100%; max-width: 800px; margin: 20px auto; display: block; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="logo.jpg" alt="Maasinta Media" class="logo-img">
+        <span class="clarion">Ewangán E Maa</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="maasinta-aai.html">Maasinta Aai</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h1 style="text-align:center; margin-bottom: 8px;">Maasinta Aai</h1>
+      <p class="lead">Stories, history, culture, and living heritage of the Maasai people.</p>
+
+      <div class="subtabs">
+        <button class="active" onclick="showTab('history')">History of the Maasai</button>
+        <button onclick="showTab('culture')">Culture</button>
+        <button onclick="showTab('subtribes')">Maasai SubTribes</button>
+        <button onclick="showTab('geography')">Geographical Spread</button>
+        <button onclick="showTab('church')">The Church</button>
+      </div>
+
+      <!-- History -->
+      <div id="history" class="tab-content active">
+        <h3>Origins and Legends</h3>
+        <p>According to Maasai oral tradition, the people migrated from the Nile Valley region (present-day South Sudan) southward through the Rift Valley, arriving in what is now southern Kenya and northern Tanzania by the 17th–18th centuries.</p>
+        <p>A central legend tells that Engai (God) owned all cattle and sent them down to the Maasai through the roots of a sacred wild fig tree. When the sky and earth separated, the cattle remained with the Maasai as a divine gift. This story underpins the belief that all cattle rightfully belong to the Maasai.</p>
+        <h3>Belief System</h3>
+        <p>The Maasai traditionally believe in one God, Engai (also Ngai or Enkai), who has dual aspects: Engai Narok (the benevolent Black God associated with rain and blessing) and Engai Na-nyokie (the Red God associated with drought and hardship). Engai dwells on Ol Doinyo Lengai (“Mountain of God”) in northern Tanzania.</p>
+        <p>Spiritual leaders known as Laiboni serve as intermediaries, healers, and prophets. Guardian spirits are believed to protect individuals from birth.</p>
+      </div>
+
+      <!-- Culture -->
+      <div id="culture" class="tab-content">
+        <h3>Life Stages and Practices</h3>
+        <p><strong>Birth:</strong> Children are welcomed into the community with naming ceremonies and blessings. Cattle play a central role even at birth.</p>
+        <p><strong>Initiation:</strong> Boys undergo Emuratare (circumcision) to become morans (warriors). The process tests bravery and marks the transition to adulthood. Girls traditionally had parallel rites.</p>
+        <p><strong>Warriorhood (Moran):</strong> Young men live as warriors, protecting livestock and the community, learning endurance, and participating in ceremonies such as the jumping dance (Adumu).</p>
+        <p><strong>Marriage:</strong> Arranged or negotiated unions strengthen alliances. Bridewealth is paid in cattle. Polygamy is traditionally practiced.</p>
+        <p><strong>Elderhood:</strong> Through ceremonies like Eunoto and Olng’esherr, morans graduate into elder status and take on leadership, dispute resolution, and spiritual guidance roles.</p>
+        <h3>Community Structures</h3>
+        <p>Society is organized by age-sets (groups of men initiated together) and clans. Elders hold decision-making power. Women manage households, build manyattas, and create beadwork. The enkang (homestead) is the basic residential unit.</p>
+      </div>
+
+      <!-- SubTribes -->
+      <div id="subtribes" class="tab-content">
+        <h3>Major Sections (Iloshon) and Clans</h3>
+        <p>The Maasai are divided into territorial sections (iloshon) and clans. Major sections include:</p>
+        <table>
+          <tr><th>Section / Subtribe</th><th>Notes</th></tr>
+          <tr><td>Purko</td><td>One of the largest and most influential sections</td></tr>
+          <tr><td>Keekonyokie</td><td>Northern section, important in age-set synchronization</td></tr>
+          <tr><td>Ilkisonko (Kisongo)</td><td>Southern section, also key in unifying rituals</td></tr>
+          <tr><td>Loita</td><td>Associated with the Loita Hills and forest</td></tr>
+          <tr><td>Siria</td><td>Western sections near the Mara</td></tr>
+          <tr><td>Matapato</td><td>Central sections</td></tr>
+          <tr><td>Kaputiei / Ilkaputiei</td><td>Eastern groups</td></tr>
+          <tr><td>Loodokilani, Damat, Salei</td><td>Other recognized sections</td></tr>
+        </table>
+        <p>Age-set system is shared across most sections, with right-hand and left-hand divisions. Specific age-set names vary by generation and section.</p>
+      </div>
+
+      <!-- Geography -->
+      <div id="geography" class="tab-content">
+        <h3>Geographical Spread</h3>
+        <p>Today the Maasai primarily inhabit southern Kenya (especially Narok and Kajiado counties) and northern Tanzania. Historically their territory covered much of the Rift Valley.</p>
+        <img src="maasai-map.jpg" alt="Maasai geographical spread" class="map-img">
+        <p>Key areas: Narok County (Maasai Mara), Kajiado County (Amboseli region), and corresponding areas across the border in Tanzania (Ngorongoro, Serengeti periphery).</p>
+      </div>
+
+      <!-- Church -->
+      <div id="church" class="tab-content">
+        <h3>Christianity in Maasailand</h3>
+        <p>Christianity entered Maasai areas primarily in the late 19th and early 20th centuries through missionary activity. Early missions faced cultural resistance but gradually established schools, clinics, and churches.</p>
+        <p>Over the decades, many Maasai have embraced Christianity while retaining elements of cultural identity. Prominent pastors and evangelists have emerged from within the community, contributing to both local churches and broader Kenyan Christian leadership.</p>
+        <p>Today churches are widespread across Narok, Kajiado, and neighboring counties. An interactive map of church locations is planned for future development.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Maasinta Media. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function showTab(id) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.subtabs button').forEach(btn => btn.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
