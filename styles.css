@@ -106,8 +106,9 @@ h1, h2, h3, h4 {
 }
 
 .social-links img {
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 
 .logo-img {
