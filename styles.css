@@ -66,10 +66,11 @@ h1, h2, h3, h4 {
 
 .clarion {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 1.8rem;
+  font-weight: 700;
   color: var(--blue);
   letter-spacing: 0.5px;
+  line-height: 1;
 }
 
 .contact-info {
