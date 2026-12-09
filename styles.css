@@ -60,7 +60,45 @@ h1, h2, h3, h4 {
 .logo {
   display: flex;
   align-items: center;
+  gap: 12px;
   text-decoration: none;
+}
+
+.clarion {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--blue);
+  letter-spacing: 0.5px;
+}
+
+.contact-info {
+  margin: 24px 0;
+  font-size: 1.05rem;
+}
+
+.contact-info a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 24px;
+  margin: 28px 0 36px;
+}
+
+.social-links a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
 }
 
 .logo-img {
